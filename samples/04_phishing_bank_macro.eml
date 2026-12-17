@@ -1,0 +1,32 @@
+Subject: Security alert: new document for your account
+From: Example Bank <security@bank-alerts.example>
+To: recipient@example.org
+Date: Tue, 05 May 2026 09:15:00 +0200
+Message-ID: <29551940@synthetic.example>
+Reply-To: documents@bank-alerts.example
+Return-Path: <bounce@other-sender.example>
+Authentication-Results: mx.recipient.example; spf=fail; dkim=fail; dmarc=fail
+Received: from mail.sender.example (mail.sender.example [203.0.113.10]) by
+ mx.recipient.example with ESMTPS; Tue, 05 May 2026 09:14:00 +0200
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2788980810546733261=="
+
+--===============2788980810546733261==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+A new secure document is attached. Open it and enable content to read it.
+
+Example Bank
+
+--===============2788980810546733261==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="statement.docm"
+MIME-Version: 1.0
+
+U3ludGhldGljIG1hY3JvIGRvY3VtZW50IHBsYWNlaG9sZGVyLiBOb3QgYSByZWFsIGZpbGUu
+
+--===============2788980810546733261==--

@@ -1,0 +1,30 @@
+Subject: Urgent: verify your account or it will be suspended
+From: paypal.com Support <alerts@secure-verify.example>
+To: recipient@example.org
+Date: Tue, 05 May 2026 09:15:00 +0200
+Message-ID: <87555004@synthetic.example>
+Reply-To: help@reply-collect.example
+Return-Path: <alerts@secure-verify.example>
+Authentication-Results: mx.recipient.example; spf=fail; dkim=fail; dmarc=fail
+Received: from mail.sender.example (mail.sender.example [203.0.113.10]) by
+ mx.recipient.example with ESMTPS; Tue, 05 May 2026 09:14:00 +0200
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0536179866785219327=="
+
+--===============0536179866785219327==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your account needs verification.
+Go to https://secure-verify.example/collect to continue.
+
+--===============0536179866785219327==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your account needs verification.</p><p><a href=3D"https://secu=
+re-verify.example/collect">https://www.paypal.com/verify</a></p></body></html>
+
+--===============0536179866785219327==--

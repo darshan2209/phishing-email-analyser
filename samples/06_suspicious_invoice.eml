@@ -1,0 +1,33 @@
+Subject: Invoice 1042 for last month
+From: Supplier Billing <billing@supplier-docs.example>
+To: recipient@example.org
+Date: Tue, 05 May 2026 09:15:00 +0200
+Message-ID: <24819924@synthetic.example>
+Reply-To: payments@supplier-collect.example
+Return-Path: <billing@supplier-docs.example>
+Authentication-Results:
+ mx.recipient.example; spf=softfail; dkim=pass; dmarc=pass
+Received: from mail.sender.example (mail.sender.example [203.0.113.10]) by
+ mx.recipient.example with ESMTPS; Tue, 05 May 2026 09:14:00 +0200
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8618163190387026515=="
+
+--===============8618163190387026515==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Your invoice is in the attached archive.
+
+Supplier Billing
+
+--===============8618163190387026515==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice-1042.zip"
+MIME-Version: 1.0
+
+U3ludGhldGljIGFyY2hpdmUgcGxhY2Vob2xkZXIuIE5vdCBhIHJlYWwgYXJjaGl2ZS4=
+
+--===============8618163190387026515==--

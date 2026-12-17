@@ -1,0 +1,18 @@
+Subject: Urgent wire transfer request, keep this between us
+From: Chief Executive <ceo@example-corp-finance.example>
+To: recipient@example.org
+Date: Tue, 05 May 2026 09:15:00 +0200
+Message-ID: <67114787@synthetic.example>
+Reply-To: ceo@personal-mail.example
+Return-Path: <ceo@example-corp-finance.example>
+Authentication-Results: mx.recipient.example; spf=pass; dkim=none; dmarc=fail
+Received: from mail.sender.example (mail.sender.example [203.0.113.10]) by
+ mx.recipient.example with ESMTPS; Tue, 05 May 2026 09:14:00 +0200
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+I need a wire transfer handled today. Please reply to this message and I will=
+ send the details. Do not discuss this with anyone else yet.
