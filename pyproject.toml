@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-email-analyser"
+version = "0.1.0"
+description = "Offline .eml phishing analysis that produces a Markdown verdict worksheet. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+phishing-email-analyser = "phishing_email_analyser.cli:main"
+
+[tool.setuptools]
+packages = ["phishing_email_analyser"]
